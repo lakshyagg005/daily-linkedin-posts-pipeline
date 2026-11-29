@@ -3,25 +3,6 @@
   "entries": [
     {
       "date": "2026-10-20",
-      "topic": "Embedded AI evaluators won’t be an easy solution, Hugging Face’s policy chief says",
-      "angle": "Impact of this technical shift on software builders and product strategy.",
-      "thesis": "The idea of embedded evaluators — in which supposedly \"neutral\" third-party observers are placed inside AI organizations — has been popularized over the last several months, as AI labs grapple with a rash of safety incidents that have spurred concern",
-      "linkedin_hook": "Embedded AI Evaluators Won't Be Easy",
-      "x_themes": [
-        "interesting",
-        "contrarian",
-        "builder"
-      ],
-      "sources": [
-        {
-          "title": "Embedded AI evaluators won’t be an easy solution, Hugging Face’s policy chief says",
-          "url": "https://techcrunch.com/2026/10/19/embedded-ai-evaluators-wont-be-an-easy-solution-hugging-faces-policy-chief-says/",
-          "source_type": "high_quality_journalism"
-        }
-      ]
-    },
-    {
-      "date": "2026-10-20",
       "topic": "Microsoft says AI agents are like insider threats as ‘frontier models can’t be trusted’",
       "angle": "Impact of this technical shift on software builders and product strategy.",
       "thesis": "Microsoft wants enterprises to closely watch the agents that employees use with systems not controlled by AI labs like OpenAI and Anthropic.",
@@ -1279,6 +1260,26 @@
           "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
           "source_type": "high_quality_journalism",
           "published_date": "Thu, 26 Nov 2026 16:00:00 +0000"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "topic": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "angle": "Impact of this technical shift on software builders, engineers, and product strategy.",
+      "thesis": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "linkedin_hook": "Anthropic denied that Claude is trained to sabotage work.",
+      "x_themes": [
+        "interesting",
+        "contrarian",
+        "builder"
+      ],
+      "sources": [
+        {
+          "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+          "source_type": "high_quality_journalism",
+          "published_date": "Sat, 28 Nov 2026 20:45:00 +0000"
         }
       ]
     }
