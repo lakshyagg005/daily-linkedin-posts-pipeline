@@ -3,30 +3,6 @@
   "entries": [
     {
       "date": "2026-10-21",
-      "topic": "Anthropic pitches AI safety bill that may block a model if 50+ people could be killed",
-      "angle": "Impact of this technical shift on software builders and product strategy.",
-      "thesis": "The proposed policy seems to offer protections against AI run amok but actually forbids federal agencies from blocking a model's release without the permission of a judge.",
-      "linkedin_hook": "Anthropic's AI Safety Proposal",
-      "x_themes": [
-        "interesting",
-        "contrarian",
-        "builder"
-      ],
-      "sources": [
-        {
-          "title": "Anthropic pitches AI safety bill that may block a model if 50+ people could be killed",
-          "url": "https://techcrunch.com/2026/10/20/anthropic-pitches-ai-safety-bill-that-may-block-a-model-if-50-people-could-be-killed/",
-          "source_type": "high_quality_journalism"
-        }
-      ],
-      "linkedin_published": true,
-      "linkedin_post_id": "urn:li:ugcPost:7518525639520411649",
-      "linkedin_post_type": "document_carousel",
-      "carousel_status": "published",
-      "linkedin_published_at": "2026-10-21T04:16:40.199453+00:00"
-    },
-    {
-      "date": "2026-10-21",
       "topic": "Hugging Face CEO warns that Netflix’s OpenAI hack documentary isn’t accurate",
       "angle": "Impact of this technical shift on software builders and product strategy.",
       "thesis": "Before you share the Netflix documentary \"AI Gone Rogue,\" take note. Clem Delangue, Hugging Face's co-founder who is featured in the film, says it went \"full doomer mode\" and isn't accurate.",
@@ -1281,6 +1257,26 @@
           "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
           "source_type": "high_quality_journalism",
           "published_date": "Mon, 30 Nov 2026 15:45:19 +0000"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "topic": "There’s a lot of open-source robotics data all of a sudden",
+      "angle": "Impact of this technical shift on software builders, engineers, and product strategy.",
+      "thesis": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
+      "linkedin_hook": "Robotics data is going open",
+      "x_themes": [
+        "interesting",
+        "contrarian",
+        "builder"
+      ],
+      "sources": [
+        {
+          "title": "There’s a lot of open-source robotics data all of a sudden",
+          "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+          "source_type": "high_quality_journalism",
+          "published_date": "Tue, 01 Dec 2026 20:50:04 +0000"
         }
       ]
     }
