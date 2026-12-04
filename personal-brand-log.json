@@ -3,31 +3,6 @@
   "entries": [
     {
       "date": "2026-10-22",
-      "topic": "Blackstone’s Jas Khaira says fears over AI-buildout debt are overblown",
-      "angle": "Impact of this technical shift on software builders, engineers, and product strategy.",
-      "thesis": "Blackstone’s AI head on why the PE giant isn't panicked by market jitters.",
-      "linkedin_hook": "Is AI Infrastructure Debt a Real Risk?",
-      "x_themes": [
-        "interesting",
-        "contrarian",
-        "builder"
-      ],
-      "sources": [
-        {
-          "title": "Blackstone’s Jas Khaira says fears over AI-buildout debt are overblown",
-          "url": "https://techcrunch.com/2026/10/21/blackstones-jas-khaira-says-fears-over-ai-buildout-debt-are-overblown/",
-          "source_type": "high_quality_journalism",
-          "published_date": "Wed, 21 Oct 2026 22:51:22 +0000"
-        }
-      ],
-      "linkedin_published": true,
-      "linkedin_post_id": "urn:li:ugcPost:7518921590684794881",
-      "linkedin_post_type": "document_carousel",
-      "carousel_status": "published",
-      "linkedin_published_at": "2026-10-22T06:30:02.470734+00:00"
-    },
-    {
-      "date": "2026-10-22",
       "topic": "While Amazon blocks AI agents, Walmart rolls out the welcome mat",
       "angle": "Impact of this technical shift on software builders, engineers, and product strategy.",
       "thesis": "As Amazon blocks AI agents from shopping on its site, Walmart is taking the opposite approach, introducing new technology that lets AI agents make purchases on customers' behalf, with controls over spending and transaction approvals.",
@@ -1278,6 +1253,26 @@
           "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
           "source_type": "high_quality_journalism",
           "published_date": "Thu, 03 Dec 2026 02:10:36 +0000"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "topic": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "angle": "Impact of this technical shift on software builders, engineers, and product strategy.",
+      "thesis": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+      "linkedin_hook": "Nvidia’s CEO under Senate fire",
+      "x_themes": [
+        "interesting",
+        "contrarian",
+        "builder"
+      ],
+      "sources": [
+        {
+          "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+          "source_type": "high_quality_journalism",
+          "published_date": "Fri, 04 Dec 2026 00:35:52 +0000"
         }
       ]
     }
