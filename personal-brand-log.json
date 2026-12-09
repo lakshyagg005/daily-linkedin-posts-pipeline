@@ -3,31 +3,6 @@
   "entries": [
     {
       "date": "2026-10-24",
-      "topic": "OpenAI says it will no longer train its AI models on the live internet, citing “significant risks”",
-      "angle": "Impact of this technical shift on software builders, engineers, and product strategy.",
-      "thesis": "OpenAI will cut frontier models off from the internet weeks after one of its engineers said that solution wouldn't work.",
-      "linkedin_hook": "OpenAI pulls the plug on live‑internet training",
-      "x_themes": [
-        "interesting",
-        "contrarian",
-        "builder"
-      ],
-      "sources": [
-        {
-          "title": "OpenAI says it will no longer train its AI models on the live internet, citing “significant risks”",
-          "url": "https://techcrunch.com/2026/10/23/openai-says-it-will-no-longer-train-its-ai-models-on-the-live-internet-citing-significant-risks/",
-          "source_type": "high_quality_journalism",
-          "published_date": "Fri, 23 Oct 2026 23:05:49 +0000"
-        }
-      ],
-      "linkedin_published": true,
-      "linkedin_post_id": "urn:li:ugcPost:7519631461960810496",
-      "linkedin_post_type": "document_carousel",
-      "carousel_status": "published",
-      "linkedin_published_at": "2026-10-24T05:30:48.831316+00:00"
-    },
-    {
-      "date": "2026-10-24",
       "topic": "Hottest toy for Christmas? Nvidia CEO plays with adorable Microduck robots, 20,000 sell",
       "angle": "Impact of this technical shift on software builders, engineers, and product strategy.",
       "thesis": "The robots, stomping their little feet and making tiny R2-D2 noises, sat, fell down dead for a \"nap,\" and summersaulted on voice command.",
@@ -1268,6 +1243,26 @@
           "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
           "source_type": "high_quality_journalism",
           "published_date": "Tue, 08 Dec 2026 15:41:08 +0000"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "topic": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+      "angle": "Impact of this technical shift on software builders, engineers, and product strategy.",
+      "thesis": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
+      "linkedin_hook": "App Store rankings reveal hidden signals",
+      "x_themes": [
+        "interesting",
+        "contrarian",
+        "builder"
+      ],
+      "sources": [
+        {
+          "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+          "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+          "source_type": "high_quality_journalism",
+          "published_date": "Wed, 09 Dec 2026 17:47:47 +0000"
         }
       ]
     }
