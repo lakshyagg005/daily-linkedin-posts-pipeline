@@ -3,31 +3,6 @@
   "entries": [
     {
       "date": "2026-10-25",
-      "topic": "Block’s new voice model sounds eerily human",
-      "angle": "Impact of this technical shift on software builders, engineers, and product strategy.",
-      "thesis": "Block said that the voice model can run locally on a MacBook M4 Max",
-      "linkedin_hook": "Voice AI goes offline",
-      "x_themes": [
-        "interesting",
-        "contrarian",
-        "builder"
-      ],
-      "sources": [
-        {
-          "title": "Block’s new voice model sounds eerily human",
-          "url": "https://techcrunch.com/2026/10/24/blocks-new-voice-model-sounds-eerily-human/",
-          "source_type": "high_quality_journalism",
-          "published_date": "Sat, 24 Oct 2026 16:00:00 +0000"
-        }
-      ],
-      "linkedin_published": true,
-      "linkedin_post_id": "urn:li:ugcPost:7519992250035269632",
-      "linkedin_post_type": "document_carousel",
-      "carousel_status": "published",
-      "linkedin_published_at": "2026-10-25T05:24:27.413862+00:00"
-    },
-    {
-      "date": "2026-10-25",
       "topic": "Forced to pick, Grok’s AI model chooses Republicans. OpenAI’s picks Democrats.",
       "angle": "Impact of this technical shift on software builders, engineers, and product strategy.",
       "thesis": "A new study found Grok's AI overwhelmingly recommends Republican candidates while OpenAI's GPT favors Democrats, with the two AI models disagreeing in more than 90% of nearly 500 election races.",
@@ -1263,6 +1238,26 @@
           "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
           "source_type": "high_quality_journalism",
           "published_date": "Thu, 10 Dec 2026 18:49:39 +0000"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "topic": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "angle": "Impact of this technical shift on software builders, engineers, and product strategy.",
+      "thesis": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+      "linkedin_hook": "Tall walls, louder questions",
+      "x_themes": [
+        "interesting",
+        "contrarian",
+        "builder"
+      ],
+      "sources": [
+        {
+          "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+          "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+          "source_type": "high_quality_journalism",
+          "published_date": "Fri, 11 Dec 2026 20:57:05 +0000"
         }
       ]
     }
