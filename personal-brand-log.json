@@ -2,26 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "date": "2026-10-25",
-      "topic": "Forced to pick, Grok’s AI model chooses Republicans. OpenAI’s picks Democrats.",
-      "angle": "Impact of this technical shift on software builders, engineers, and product strategy.",
-      "thesis": "A new study found Grok's AI overwhelmingly recommends Republican candidates while OpenAI's GPT favors Democrats, with the two AI models disagreeing in more than 90% of nearly 500 election races.",
-      "linkedin_hook": "AI models pick sides",
-      "x_themes": [
-        "interesting",
-        "contrarian",
-        "builder"
-      ],
-      "sources": [
-        {
-          "title": "Forced to pick, Grok’s AI model chooses Republicans. OpenAI’s picks Democrats.",
-          "url": "https://techcrunch.com/2026/10/24/forced-to-pick-groks-ai-model-chooses-republicans-openais-picks-democrats/",
-          "source_type": "high_quality_journalism",
-          "published_date": "Sat, 24 Oct 2026 15:00:00 +0000"
-        }
-      ]
-    },
-    {
       "date": "2026-10-26",
       "topic": "Grok releases the first seven minutes of its AI-generated ‘Odyssey’",
       "angle": "Impact of this technical shift on software builders, engineers, and product strategy.",
@@ -1258,6 +1238,26 @@
           "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
           "source_type": "high_quality_journalism",
           "published_date": "Fri, 11 Dec 2026 20:57:05 +0000"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "topic": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "angle": "Impact of this technical shift on software builders, engineers, and product strategy.",
+      "thesis": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "linkedin_hook": "Safety insiders go public",
+      "x_themes": [
+        "interesting",
+        "contrarian",
+        "builder"
+      ],
+      "sources": [
+        {
+          "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+          "source_type": "high_quality_journalism",
+          "published_date": "Sat, 12 Dec 2026 18:00:00 +0000"
         }
       ]
     }
