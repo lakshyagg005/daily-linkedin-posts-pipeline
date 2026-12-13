@@ -3,31 +3,6 @@
   "entries": [
     {
       "date": "2026-10-26",
-      "topic": "Grok releases the first seven minutes of its AI-generated ‘Odyssey’",
-      "angle": "Impact of this technical shift on software builders, engineers, and product strategy.",
-      "thesis": "The footage looks okay, as long as you're not seeking artistry, inspiration, or human interest.",
-      "linkedin_hook": "First glimpse of AI‑generated cinema",
-      "x_themes": [
-        "interesting",
-        "contrarian",
-        "builder"
-      ],
-      "sources": [
-        {
-          "title": "Grok releases the first seven minutes of its AI-generated ‘Odyssey’",
-          "url": "https://techcrunch.com/2026/10/25/grok-releases-the-first-seven-minutes-of-its-ai-generated-odyssey/",
-          "source_type": "high_quality_journalism",
-          "published_date": "Sun, 25 Oct 2026 21:31:16 +0000"
-        }
-      ],
-      "linkedin_published": true,
-      "linkedin_post_id": "urn:li:ugcPost:7520404615096471552",
-      "linkedin_post_type": "document_carousel",
-      "carousel_status": "published",
-      "linkedin_published_at": "2026-10-26T08:43:02.938801+00:00"
-    },
-    {
-      "date": "2026-10-26",
       "topic": "AI delivers ‘zero financial payoff’ to most companies, Apollo economist says",
       "angle": "Impact of this technical shift on software builders, engineers, and product strategy.",
       "thesis": "\"Despite massive investments and widespread hype around artificial intelligence, the technology has delivered zero financial payoff to corporate America outside of tech.\"",
@@ -1258,6 +1233,26 @@
           "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
           "source_type": "high_quality_journalism",
           "published_date": "Sat, 12 Dec 2026 18:00:00 +0000"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "topic": "There’s more to the AI viking slop that’s circulating the internet",
+      "angle": "Impact of this technical shift on software builders, engineers, and product strategy.",
+      "thesis": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "linkedin_hook": "AI Vikings: More Than a Meme",
+      "x_themes": [
+        "interesting",
+        "contrarian",
+        "builder"
+      ],
+      "sources": [
+        {
+          "title": "There’s more to the AI viking slop that’s circulating the internet",
+          "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+          "source_type": "high_quality_journalism",
+          "published_date": "Sun, 13 Dec 2026 16:00:00 +0000"
         }
       ]
     }
