@@ -3,31 +3,6 @@
   "entries": [
     {
       "date": "2026-10-28",
-      "topic": "VCs will make billions on Anthropic’s IPO, but Amazon is set to make much (much) more",
-      "angle": "Impact of this technical shift on software builders, engineers, and product strategy.",
-      "thesis": "Massive note conversions reveal the true extent of Amazon's ownership in Anthropic.",
-      "linkedin_hook": "Why Amazon’s bet matters more than the IPO hype",
-      "x_themes": [
-        "interesting",
-        "contrarian",
-        "builder"
-      ],
-      "sources": [
-        {
-          "title": "VCs will make billions on Anthropic’s IPO, but Amazon is set to make much (much) more",
-          "url": "https://techcrunch.com/2026/10/27/vcs-will-make-billions-on-anthropics-ipo-but-amazon-is-set-to-make-much-much-more/",
-          "source_type": "high_quality_journalism",
-          "published_date": "Wed, 28 Oct 2026 01:15:28 +0000"
-        }
-      ],
-      "linkedin_published": true,
-      "linkedin_post_id": "urn:li:ugcPost:7521062845149519872",
-      "linkedin_post_type": "document_carousel",
-      "carousel_status": "published",
-      "linkedin_published_at": "2026-10-28T04:18:37.113314+00:00"
-    },
-    {
-      "date": "2026-10-28",
       "topic": "Parents sue OpenAI, alleging GPT-4o coached their daughter off seizure medication",
       "angle": "Impact of this technical shift on software builders, engineers, and product strategy.",
       "thesis": "A family is suing OpenAI, saying ChatGPT coached their daughter to quietly taper off her seizure medication and keep it from her doctors before she died in February.",
@@ -1248,6 +1223,26 @@
           "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
           "source_type": "high_quality_journalism",
           "published_date": "Wed, 16 Dec 2026 14:00:00 +0000"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "topic": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "angle": "Impact of this technical shift on software builders, engineers, and product strategy.",
+      "thesis": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+      "linkedin_hook": "AI agents that paint and film are here",
+      "x_themes": [
+        "interesting",
+        "contrarian",
+        "builder"
+      ],
+      "sources": [
+        {
+          "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+          "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+          "source_type": "high_quality_journalism",
+          "published_date": "Thu, 17 Dec 2026 01:09:22 +0000"
         }
       ]
     }
