@@ -3,31 +3,6 @@
   "entries": [
     {
       "date": "2026-10-29",
-      "topic": "Anthropic just launched tools to show companies what their AI spending is buying",
-      "angle": "Impact of this technical shift on software builders, engineers, and product strategy.",
-      "thesis": "The frontier lab is lifting the curtain on how users spend money on its models ahead of a planned IPO.",
-      "linkedin_hook": "Anthropic just opened the books on AI spend.",
-      "x_themes": [
-        "interesting",
-        "contrarian",
-        "builder"
-      ],
-      "sources": [
-        {
-          "title": "Anthropic just launched tools to show companies what their AI spending is buying",
-          "url": "https://techcrunch.com/2026/10/28/anthropic-just-launched-tools-to-show-companies-what-their-ai-spending-is-buying/",
-          "source_type": "high_quality_journalism",
-          "published_date": "Wed, 28 Oct 2026 19:19:58 +0000"
-        }
-      ],
-      "linkedin_published": true,
-      "linkedin_post_id": "urn:li:ugcPost:7521472152760446976",
-      "linkedin_post_type": "document_carousel",
-      "carousel_status": "published",
-      "linkedin_published_at": "2026-10-29T07:25:03.696740+00:00"
-    },
-    {
-      "date": "2026-10-29",
       "topic": "Wiz’s CTO on PHP2Shell and the coming ‘vulnpocalypse’",
       "angle": "Impact of this technical shift on software builders, engineers, and product strategy.",
       "thesis": "The PHP scare may have faded from your feed, but the cleanup is far from over. Last week, two critical bugs in the open source language behind roughly 70% of websites left organizations scrambling to fix their systems, with some taking sites offline until the vulnerabilities coul",
@@ -1243,6 +1218,26 @@
           "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
           "source_type": "high_quality_journalism",
           "published_date": "Fri, 18 Dec 2026 01:32:25 +0000"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "topic": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "angle": "Impact of this technical shift on software builders, engineers, and product strategy.",
+      "thesis": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "linkedin_hook": "AI security apocalypse? Not yet.",
+      "x_themes": [
+        "interesting",
+        "contrarian",
+        "builder"
+      ],
+      "sources": [
+        {
+          "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+          "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+          "source_type": "high_quality_journalism",
+          "published_date": "Fri, 18 Dec 2026 23:43:27 +0000"
         }
       ]
     }
