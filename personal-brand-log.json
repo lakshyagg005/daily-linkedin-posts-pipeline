@@ -2,26 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "date": "2026-10-29",
-      "topic": "Wiz’s CTO on PHP2Shell and the coming ‘vulnpocalypse’",
-      "angle": "Impact of this technical shift on software builders, engineers, and product strategy.",
-      "thesis": "The PHP scare may have faded from your feed, but the cleanup is far from over. Last week, two critical bugs in the open source language behind roughly 70% of websites left organizations scrambling to fix their systems, with some taking sites offline until the vulnerabilities coul",
-      "linkedin_hook": "PHP2Shell sparks a ‘vulnpocalypse’",
-      "x_themes": [
-        "interesting",
-        "contrarian",
-        "builder"
-      ],
-      "sources": [
-        {
-          "title": "Wiz’s CTO on PHP2Shell and the coming ‘vulnpocalypse’",
-          "url": "https://techcrunch.com/video/wizs-cto-on-php2shell-and-the-coming-vulnpocalypse/",
-          "source_type": "high_quality_journalism",
-          "published_date": "Wed, 28 Oct 2026 19:05:46 +0000"
-        }
-      ]
-    },
-    {
       "date": "2026-10-30",
       "topic": "You don’t need to believe in a god to get a religious exemption from using AI at work",
       "angle": "Impact of this technical shift on software builders, engineers, and product strategy.",
@@ -1238,6 +1218,26 @@
           "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
           "source_type": "high_quality_journalism",
           "published_date": "Fri, 18 Dec 2026 23:43:27 +0000"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "topic": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "angle": "Impact of this technical shift on software builders, engineers, and product strategy.",
+      "thesis": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "linkedin_hook": "When AI moves faster than its users",
+      "x_themes": [
+        "interesting",
+        "contrarian",
+        "builder"
+      ],
+      "sources": [
+        {
+          "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+          "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+          "source_type": "high_quality_journalism",
+          "published_date": "Sat, 19 Dec 2026 20:43:28 +0000"
         }
       ]
     }
