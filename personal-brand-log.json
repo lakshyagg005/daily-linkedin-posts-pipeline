@@ -2,51 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "date": "2026-10-30",
-      "topic": "You don’t need to believe in a god to get a religious exemption from using AI at work",
-      "angle": "Impact of this technical shift on software builders, engineers, and product strategy.",
-      "thesis": "David Durman, a University of Kentucky administrator, recently earned a religious exemption from using AI in the workplace.",
-      "linkedin_hook": "When faith meets code",
-      "x_themes": [
-        "interesting",
-        "contrarian",
-        "builder"
-      ],
-      "sources": [
-        {
-          "title": "You don’t need to believe in a god to get a religious exemption from using AI at work",
-          "url": "https://techcrunch.com/2026/10/29/you-dont-need-to-believe-in-a-god-to-get-a-religious-exemption-from-using-ai-at-work/",
-          "source_type": "high_quality_journalism",
-          "published_date": "Fri, 30 Oct 2026 01:20:48 +0000"
-        }
-      ],
-      "linkedin_published": true,
-      "linkedin_post_id": "urn:li:ugcPost:7521839571702120448",
-      "linkedin_post_type": "document_carousel",
-      "carousel_status": "published",
-      "linkedin_published_at": "2026-10-30T07:45:03.123352+00:00"
-    },
-    {
-      "date": "2026-10-30",
-      "topic": "As search traffic dries up, Reddit announces it’s shifting to a logged-in experience",
-      "angle": "Impact of this technical shift on software builders, engineers, and product strategy.",
-      "thesis": "As AI transforms how people find information online, Reddit is rethinking its open-web roots to protect its audience and business.",
-      "linkedin_hook": "Reddit's Logged-In Pivot",
-      "x_themes": [
-        "interesting",
-        "contrarian",
-        "builder"
-      ],
-      "sources": [
-        {
-          "title": "As search traffic dries up, Reddit announces it’s shifting to a logged-in experience",
-          "url": "https://techcrunch.com/2026/10/29/as-search-traffic-dries-up-reddit-announces-its-shifting-to-a-logged-in-experience/",
-          "source_type": "high_quality_journalism",
-          "published_date": "Thu, 29 Oct 2026 20:08:31 +0000"
-        }
-      ]
-    },
-    {
       "date": "2026-10-31",
       "topic": "Nvidia weighs playing the cosigner for Nscale’s AI data center in West Virginia",
       "angle": "Impact of this technical shift on software builders, engineers, and product strategy.",
@@ -1238,6 +1193,46 @@
           "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
           "source_type": "high_quality_journalism",
           "published_date": "Sat, 19 Dec 2026 20:43:28 +0000"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "topic": "‘Dune’ director says ‘there’s no AI in the film’",
+      "angle": "Impact of this technical shift on software builders, engineers, and product strategy.",
+      "thesis": "\"If it replaces human creativity, then there's a problem.\"",
+      "linkedin_hook": "Zero AI in a blockbuster",
+      "x_themes": [
+        "interesting",
+        "contrarian",
+        "builder"
+      ],
+      "sources": [
+        {
+          "title": "‘Dune’ director says ‘there’s no AI in the film’",
+          "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+          "source_type": "high_quality_journalism",
+          "published_date": "Sun, 20 Dec 2026 21:48:42 +0000"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "topic": "US Senate passes new chip export controls",
+      "angle": "Impact of this technical shift on software builders, engineers, and product strategy.",
+      "thesis": "The House could take up the bill on Monday.",
+      "linkedin_hook": "New chip export controls cleared by Senate",
+      "x_themes": [
+        "interesting",
+        "contrarian",
+        "builder"
+      ],
+      "sources": [
+        {
+          "title": "US Senate passes new chip export controls",
+          "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+          "source_type": "high_quality_journalism",
+          "published_date": "Sun, 20 Dec 2026 21:05:06 +0000"
         }
       ]
     }
