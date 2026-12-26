@@ -2,26 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "date": "2026-11-02",
-      "topic": "OpenAI might rebrand its data centers as ‘AI compute campuses’",
-      "angle": "Impact of this technical shift on software builders, engineers, and product strategy.",
-      "thesis": "Data centers are deeply unpopular. But what if we called them something else?",
-      "linkedin_hook": "Rename the machines",
-      "x_themes": [
-        "interesting",
-        "contrarian",
-        "builder"
-      ],
-      "sources": [
-        {
-          "title": "OpenAI might rebrand its data centers as ‘AI compute campuses’",
-          "url": "https://techcrunch.com/2026/11/01/openai-might-rebrand-its-data-centers-as-ai-compute-campuses/",
-          "source_type": "high_quality_journalism",
-          "published_date": "Sun, 01 Nov 2026 21:55:23 +0000"
-        }
-      ]
-    },
-    {
       "date": "2026-11-03",
       "topic": "Apple Watch’s AI features for rewinding and recapping conversations begin beta testing",
       "angle": "Impact of this technical shift on software builders, engineers, and product strategy.",
@@ -1223,6 +1203,26 @@
           "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
           "source_type": "high_quality_journalism",
           "published_date": "Thu, 24 Dec 2026 22:32:42 +0000"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "topic": "2026 was the year AI pace-quitting became a thing",
+      "angle": "Impact of this technical shift on software builders, engineers, and product strategy.",
+      "thesis": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "linkedin_hook": "2026: the year AI pace-quitting became a thing",
+      "x_themes": [
+        "interesting",
+        "contrarian",
+        "builder"
+      ],
+      "sources": [
+        {
+          "title": "2026 was the year AI pace-quitting became a thing",
+          "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+          "source_type": "high_quality_journalism",
+          "published_date": "Fri, 25 Dec 2026 23:25:29 +0000"
         }
       ]
     }
