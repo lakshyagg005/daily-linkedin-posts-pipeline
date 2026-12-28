@@ -3,31 +3,6 @@
   "entries": [
     {
       "date": "2026-11-04",
-      "topic": "Anthropic is working on a system to prove AI models’ identity",
-      "angle": "Impact of this technical shift on software builders, engineers, and product strategy.",
-      "thesis": "Called FlashProve, the system would let anyone check that an AI response really came from the model it claims to be from.",
-      "linkedin_hook": "Who actually generated that output?",
-      "x_themes": [
-        "interesting",
-        "contrarian",
-        "builder"
-      ],
-      "sources": [
-        {
-          "title": "Anthropic is working on a system to prove AI models’ identity",
-          "url": "https://techcrunch.com/2026/11/03/anthropic-is-working-on-a-system-to-prove-ai-models-identity/",
-          "source_type": "high_quality_journalism",
-          "published_date": "Tue, 03 Nov 2026 22:41:03 +0000"
-        }
-      ],
-      "linkedin_published": true,
-      "linkedin_post_id": "urn:li:ugcPost:7523721756369616896",
-      "linkedin_post_type": "document_carousel",
-      "carousel_status": "published",
-      "linkedin_published_at": "2026-11-04T12:24:11.507519+00:00"
-    },
-    {
-      "date": "2026-11-04",
       "topic": "Data centers are turning to old jet engines as the wait for power grows",
       "angle": "Impact of this technical shift on software builders, engineers, and product strategy.",
       "thesis": "The years-long wait for access to the grid and new turbines is causing data center builders to turn to an unusual, less-efficient and less environmentally friendly solution: once-discarded jet engines.",
@@ -1223,6 +1198,26 @@
           "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
           "source_type": "high_quality_journalism",
           "published_date": "Sat, 26 Dec 2026 21:30:32 +0000"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "topic": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "angle": "Impact of this technical shift on software builders, engineers, and product strategy.",
+      "thesis": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "linkedin_hook": "A warning that could change your tech stack",
+      "x_themes": [
+        "interesting",
+        "contrarian",
+        "builder"
+      ],
+      "sources": [
+        {
+          "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+          "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+          "source_type": "high_quality_journalism",
+          "published_date": "Sun, 27 Dec 2026 22:15:00 +0000"
         }
       ]
     }
