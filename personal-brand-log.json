@@ -2,26 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "date": "2026-11-04",
-      "topic": "Data centers are turning to old jet engines as the wait for power grows",
-      "angle": "Impact of this technical shift on software builders, engineers, and product strategy.",
-      "thesis": "The years-long wait for access to the grid and new turbines is causing data center builders to turn to an unusual, less-efficient and less environmentally friendly solution: once-discarded jet engines.",
-      "linkedin_hook": "When the grid stalls, jet engines spin up",
-      "x_themes": [
-        "interesting",
-        "contrarian",
-        "builder"
-      ],
-      "sources": [
-        {
-          "title": "Data centers are turning to old jet engines as the wait for power grows",
-          "url": "https://techcrunch.com/2026/11/03/data-centers-are-turning-to-old-jet-engines-as-the-wait-for-power-grows/",
-          "source_type": "high_quality_journalism",
-          "published_date": "Tue, 03 Nov 2026 22:19:53 +0000"
-        }
-      ]
-    },
-    {
       "date": "2026-11-05",
       "topic": "Agility is the first pure humanoid robot company on the stock market. Are you buying?",
       "angle": "Impact of this technical shift on software builders, engineers, and product strategy.",
@@ -1218,6 +1198,26 @@
           "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
           "source_type": "high_quality_journalism",
           "published_date": "Sun, 27 Dec 2026 22:15:00 +0000"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "topic": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "angle": "Impact of this technical shift on software builders, engineers, and product strategy.",
+      "thesis": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "linkedin_hook": "AI boosts code speed, but at what cost?",
+      "x_themes": [
+        "interesting",
+        "contrarian",
+        "builder"
+      ],
+      "sources": [
+        {
+          "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+          "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+          "source_type": "high_quality_journalism",
+          "published_date": "Mon, 28 Dec 2026 22:30:28 +0000"
         }
       ]
     }
