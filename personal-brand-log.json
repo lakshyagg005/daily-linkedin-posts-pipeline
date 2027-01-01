@@ -3,26 +3,6 @@
   "entries": [
     {
       "date": "2026-11-06",
-      "topic": "Meta warns that election backlash against data centers could make AI expansion harder",
-      "angle": "Impact of this technical shift on software builders, engineers, and product strategy.",
-      "thesis": "Meta warns that growing political opposition to data centers could threaten future AI investments, as communities push back against massive infrastructure projects.",
-      "linkedin_hook": "When politics meets silicon",
-      "x_themes": [
-        "interesting",
-        "contrarian",
-        "builder"
-      ],
-      "sources": [
-        {
-          "title": "Meta warns that election backlash against data centers could make AI expansion harder",
-          "url": "https://techcrunch.com/2026/11/05/metas-warns-that-election-backlash-against-data-centers-could-make-ai-expansion-harder/",
-          "source_type": "high_quality_journalism",
-          "published_date": "Thu, 05 Nov 2026 19:12:39 +0000"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-06",
       "topic": "OpenAI released a new cybersecurity model. Is that enough?",
       "angle": "Impact of this technical shift on software builders, engineers, and product strategy.",
       "thesis": "OpenAI's newest cybersecurity model comes out as AI labs face scrutiny of their work to protect digital infrastructure.",
@@ -1213,6 +1193,26 @@
           "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
           "source_type": "high_quality_journalism",
           "published_date": "Wed, 30 Dec 2026 15:27:00 +0000"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "topic": "AI is coming up with math that even experts find strange",
+      "angle": "Impact of this technical shift on software builders, engineers, and product strategy.",
+      "thesis": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "linkedin_hook": "AI Is Inventing Math Experts Don't Recognize",
+      "x_themes": [
+        "interesting",
+        "contrarian",
+        "builder"
+      ],
+      "sources": [
+        {
+          "title": "AI is coming up with math that even experts find strange",
+          "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+          "source_type": "high_quality_journalism",
+          "published_date": "Thu, 31 Dec 2026 19:27:58 +0000"
         }
       ]
     }
